@@ -2,7 +2,7 @@
 <h3 align="center">Java Backend Engineer · Spring Boot · Authentication Systems · API Engineering</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=18&duration=2800&pause=900&color=64FFDA&center=true&vCenter=true&width=560&lines=Building+backend+systems+that+verify+who's+on+the+other+end;Java+%2B+Spring+Boot+%2B+PostgreSQL;JWT+%C2%B7+OAuth+2.0+%C2%B7+OTP+%C2%B7+QR+Authentication;Currently%3A+open+to+backend+engineering+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=18&duration=2800&pause=900&color=000000&center=true&vCenter=true&width=560&lines=Building+backend+systems+that+verify+who's+on+the+other+end;Java+%2B+Spring+Boot+%2B+PostgreSQL;JWT+%C2%B7+OAuth+2.0+%C2%B7+OTP+%C2%B7+QR+Authentication;Currently%3A+open+to+backend+engineering+roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
