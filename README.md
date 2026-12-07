@@ -1,35 +1,86 @@
-<h1 align="center">Hi, I'm Hanimuz Jaman 👋</h1>
-<h3 align="center">Java Backend Engineer · Spring Boot · Authentication Systems · API Engineering</h3>
+<h1 align="center">Hanimuz Jaman</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=18&duration=2800&pause=900&color=000000&center=true&vCenter=true&width=560&lines=Building+backend+systems+that+verify+who's+on+the+other+end;Java+%2B+Spring+Boot+%2B+PostgreSQL;JWT+%C2%B7+OAuth+2.0+%C2%B7+OTP+%C2%B7+QR+Authentication;Currently%3A+open+to+backend+engineering+roles" alt="Typing SVG" />
+  Backend Engineer · Java · Spring Boot · Security
 </p>
 
 <p align="center">
-  <a href="mailto:[email protected]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=15&duration=3000&pause=1200&color=64748B&center=true&vCenter=true&width=600&lines=Engineering+beyond+the+interface.;Building+secure+and+reliable+backend+systems.;Identity.+Security.+Architecture." alt="Typing SVG"/>
 </p>
 
+<p align="center">
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Open_to_Opportunities-166534?style=flat-square"/>
+</p>
+
+
+#### ❯ cat stack.yaml
+
+```yaml
+languages:       Java, JavaScript, SQL
+backend:         Spring Boot, Spring MVC, Node.js, REST APIs
+security:        Spring Security, JWT, OAuth 2.0, OTP, QR Authentication, RBAC
+databases:       PostgreSQL, MongoDB, Redis
+frontend:        React, Redux, Tailwind CSS
+mobile:          Flutter, Dart
+api_tooling:     Postman, Swagger/OpenAPI
+infrastructure:  Docker, Docker Compose, AWS EC2/S3, Nginx
+build_tools:     Maven
+version_control: Git, GitHub, GitHub Actions
+dev_tools:       IntelliJ IDEA, VS Code
+environment:     macOS, Zsh, Linux
+```
+
+#### ❯ cat learning.yaml
+
+```yaml
+java:
+  - JVM Internals, Concurrency, Multithreading
+  - Design Patterns, SOLID Principles
+
+spring:
+  - Spring Data JPA, Hibernate, Spring AOP
+  - Spring Cloud
+
+data:
+  - Database Indexing, Transactions, Query Optimization
+  - Caching Strategies
+
+distributed_systems:
+  - Microservices, Apache Kafka, RabbitMQ
+  - API Gateway, Resilience4j
+
+testing:
+  - JUnit, Mockito, Testcontainers
+
+devops:
+  - CI/CD, Kubernetes (basics)
+
+architecture:
+  - System Design, Clean Architecture
+  - Event-Driven Architecture
+
+computer_science:
+  - Data Structures & Algorithms
+```
+
+#### ❯ cat principles.txt
+
+```text
+01. Security by design.
+02. Simplicity over complexity.
+03. Reliability over shortcuts.
+04. Code for maintainability.
+05. Learn. Build. Iterate.
+```
 
 ---
 
-### `Tech-stack ` &nbsp;
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-3C4858?style=flat-square&logo=auth0&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/AWS_EC2/S3-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <sub>BUILD / SECURE / SCALE / REPEAT</sub>
 </p>
